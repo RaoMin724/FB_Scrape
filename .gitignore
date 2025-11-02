@@ -1,0 +1,22 @@
+# 設定檔和敏感資訊
+config.json
+fb_cookies*.json
+*.json
+!config.example.json
+__pycache__/
+*.pyc
+
+# 備份和測試文件
+*複製.py
+test*.py
+scrape_fb_groups.py
+
+# 環境相關
+.env
+venv/
+env/
+.vscode/
+
+# 系統文件
+.DS_Store
+Thumbs.db

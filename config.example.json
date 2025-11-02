@@ -1,0 +1,14 @@
+{
+    "telegram_bot_token": "your_telegram_bot_token_here",
+    "telegram_chat_id": "your_telegram_chat_id_here",
+    "cookie_file": "fb_cookies.json",
+    "keywords_list": [
+        ["關鍵字1", "關鍵字2", "價格上限"],
+        ["RTX3060", "4500"],
+        ["GTX1660TI", "2500"]
+    ],
+    "groups": [
+        {"name": "範例社團1", "id": "123456789"},
+        {"name": "範例社團2", "id": "987654321"}
+    ]
+}
